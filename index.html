@@ -1,2 +1,86 @@
-<h1>Welcome to Titan Game Studio</h1>
-<p>Contact us: support@titangamestudio.com</p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Titan Game Studio</title>
+<meta name="description" content="Titan Game Studio makes mobile games for Android: Curve Dash, an idle action RPG, and Block Puzzle 3D.">
+<meta property="og:title" content="Titan Game Studio">
+<meta property="og:description" content="Mobile games for Android: Curve Dash, an idle action RPG, and Block Puzzle 3D.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://titan-game-studio.github.io/">
+<meta property="og:image" content="https://titan-game-studio.github.io/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://titan-game-studio.github.io/">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">Titan Game Studio</a>
+  <nav aria-label="Main"><a href="#curve-dash">Curve Dash</a><a href="#block-puzzle-3d">Block Puzzle 3D</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<section class="hero">
+  <img src="assets/hero.jpg" width="1672" height="941" alt="An armoured warrior with a stone hammer in a moonlit cathedral, from Curve Dash" fetchpriority="high">
+  <div>
+    <h1>We make games for your phone</h1>
+    <p>Titan Game Studio builds Android games. Our next one is Curve Dash, an idle action RPG where your hero does the fighting and you decide how.</p>
+    <p class="acts"><a class="btn" href="#curve-dash">See Curve Dash</a><a class="btn line" href="#block-puzzle-3d">See Block Puzzle 3D</a></p>
+  </div>
+</section>
+
+<section class="band" id="curve-dash">
+  <div class="head">
+    <h2>Curve Dash</h2>
+    <p>Idle action RPG with roguelike runs. Coming soon to Google Play.</p>
+  </div>
+  <video controls muted loop playsinline preload="none" poster="assets/curve-dash-boss.jpg" width="1280" height="720" aria-label="Gameplay: the boss fight against Varkaus, the Ashen King"><source src="assets/curve-dash-boss.mp4" type="video/mp4"></video>
+  <div class="facts">
+    <div><h3>Fights on its own</h3><p>Your hero moves, attacks and casts without you. You choose the gear, the skill gems and when each skill fires.</p></div>
+    <div><h3>Pick one of three</h3><p>Loot comes as three cards. Take one and the other two are gone, so your build changes from run to run.</p></div>
+    <div><h3>Twenty waves, then a boss</h3><p>Each act ends with a boss of its own. Varkaus, the Ashen King, fights in three phases.</p></div>
+  </div>
+  <h3 class="sub">Three classes</h3>
+  <ul class="heroes">
+    <li><img src="assets/warrior.jpg" width="760" height="600" loading="lazy" alt="Warrior in plate armour"><h4>Warrior</h4><p>Melee, life and armour. Hits hard up close and shrugs off damage.</p></li>
+    <li><img src="assets/ranger.jpg" width="760" height="600" loading="lazy" alt="Ranger with a bow"><h4>Ranger</h4><p>Speed, critical strikes and evasion. Fast attacks and dodging.</p></li>
+    <li><img src="assets/mage.jpg" width="760" height="600" loading="lazy" alt="Mage in a white mask"><h4>Mage</h4><p>Elemental spells, mana and resistances. Big elemental damage.</p></li>
+  </ul>
+</section>
+
+<section class="band puzzle" id="block-puzzle-3d">
+  <video controls muted loop playsinline preload="none" poster="assets/block-puzzle-3d.jpg" width="540" height="960" aria-label="Gameplay of Block Puzzle 3D"><source src="assets/block-puzzle-3d.mp4" type="video/mp4"></video>
+  <div>
+    <h2>Block Puzzle 3D</h2>
+    <p>The falling block puzzle with a third dimension. Turn each piece in space, drop it into the grid and fill a whole layer to clear it, in front of a glowing black hole.</p>
+    <p>You can play it offline, in short sessions.</p>
+    <p class="acts"><a class="btn" href="https://play.google.com/store/apps/details?id=com.TitanGameStudio.Tetris3D">Get it on Google Play</a></p>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <h2>Contact</h2>
+  <p>For a bug, a question about your data or a business request, write to us and name the game and your phone model.</p>
+  <p><a class="mail" href="mailto:t.p.tai93@gmail.com">t.p.tai93@gmail.com</a></p>
+</section>
+</main>
+
+<footer class="band">
+  <p>© 2026 Titan Game Studio</p>
+  <nav aria-label="Legal"><a href="curve-dash/privacy.html">Curve Dash privacy</a><a href="privacy.html">Privacy policy</a><a href="https://play.google.com/store/apps/developer?id=TitanGameStudio">Google Play</a></nav>
+</footer>
+<script>
+{
+  // Clips play only while they are on screen, and never for people who ask for less motion.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    const watch = new IntersectionObserver(list => {
+      for (const e of list) e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause();
+    }, { threshold: .4 });
+    document.querySelectorAll('video').forEach(v => watch.observe(v));
+  }
+}
+</script>
+</body>
+</html>
