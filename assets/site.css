@@ -32,7 +32,7 @@ nav a:hover{text-decoration:underline}
 .btn.line:hover{background:var(--ink);border-color:var(--ink);color:#071519}
 .head{margin-bottom:28px}
 .head p{color:var(--gold);font-size:19px}
-#curve-dash video{width:100%;background:var(--deep)}
+#dreadcrown video{width:100%;background:var(--deep)}
 .facts,.heroes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .facts{margin-top:36px}
 .facts p,.heroes p{color:var(--soft)}
